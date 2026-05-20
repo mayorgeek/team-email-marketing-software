@@ -41,7 +41,7 @@ class BrandSettingController extends Controller
     public function reset(): RedirectResponse
     {
         $defaults = [
-            'company_name' => 'CyberDeals',
+            'company_name' => 'SalesVault',
             'primary_color' => '#6366f1',
             'secondary_color' => '#8b5cf6',
             'accent_color' => '#06b6d4',

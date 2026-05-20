@@ -12,7 +12,7 @@
         document.documentElement.style.setProperty('--color-accent', '{{ config("brand.accent_color", "#06b6d4") }}');
     </script>
 
-    <title>{{ config('app.name', 'CyberDeals') }}</title>
+    <title>{{ config('app.name', 'SalesVault') }}</title>
 
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=figtree:400,500,600,700,800&display=swap" rel="stylesheet" />

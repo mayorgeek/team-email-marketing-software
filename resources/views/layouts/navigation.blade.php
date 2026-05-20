@@ -5,7 +5,7 @@
             <div class="flex items-center gap-1 sm:gap-2">
                 <a href="{{ route('dashboard') }}" class="flex items-center gap-2.5 shrink-0">
                     <div class="w-8 h-8 rounded-lg brand-gradient flex items-center justify-center text-white font-bold text-sm">E</div>
-                    <span class="hidden sm:inline font-bold text-base text-gray-900 dark:text-white">{{ config('brand.company_name', config('app.name', 'CyberDeals')) }}</span>
+                    <span class="hidden sm:inline font-bold text-base text-gray-900 dark:text-white">{{ config('brand.company_name', config('app.name', 'SalesVault')) }}</span>
                 </a>
 
                 <div class="hidden lg:flex items-center ml-6">

@@ -7,7 +7,7 @@
 
     <script>if(localStorage.getItem('darkMode')==='true')document.documentElement.classList.add('dark')</script>
 
-    <title>{{ config('app.name', 'CyberDeals') }} — Email Marketing Platform</title>
+    <title>{{ config('app.name', 'SalesVault') }} — Email Marketing Platform</title>
 
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=figtree:400,500,600,700,800&display=swap" rel="stylesheet" />
@@ -26,7 +26,7 @@
             --brand-primary: {{ config('brand.primary_color', '#6366f1') }};
             --brand-secondary: {{ config('brand.secondary_color', '#8b5cf6') }};
             --brand-accent: {{ config('brand.accent_color', '#06b6d4') }};
-            --brand-name: '{{ config('brand.company_name', 'CyberDeals') }}';
+            --brand-name: '{{ config('brand.company_name', 'SalesVault') }}';
         }
         html { scroll-behavior: smooth; }
         .brand-gradient {
@@ -75,7 +75,7 @@
             <div class="flex items-center justify-between h-16">
                 <a href="/" class="flex items-center gap-2.5">
                     <div class="w-8 h-8 rounded-lg brand-gradient flex items-center justify-center text-white font-bold text-sm">E</div>
-                    <span class="font-bold text-lg">{{ config('brand.company_name', config('app.name', 'CyberDeals')) }}</span>
+                    <span class="font-bold text-lg">{{ config('brand.company_name', config('app.name', 'SalesVault')) }}</span>
                 </a>
                 <div class="hidden md:flex items-center gap-6">
                     <a href="#features" class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors">Features</a>
@@ -259,7 +259,7 @@
                 <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(255,255,255,0.1),transparent_60%)]"></div>
                 <div class="relative z-10">
                     <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Ready to Transform Your Email Marketing?</h2>
-                    <p class="text-lg sm:text-xl opacity-90 max-w-2xl mx-auto mb-8">Join teams that trust {{ config('brand.company_name', 'CyberDeals') }} to power their email campaigns.</p>
+                    <p class="text-lg sm:text-xl opacity-90 max-w-2xl mx-auto mb-8">Join teams that trust {{ config('brand.company_name', 'SalesVault') }} to power their email campaigns.</p>
                     <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                         @auth
                             <a href="{{ url('/dashboard') }}" class="px-8 py-3.5 rounded-xl bg-white text-gray-900 font-bold text-sm sm:text-base hover:bg-gray-100 transition-all">Go to Dashboard</a>
@@ -307,7 +307,7 @@
             <div class="flex flex-col md:flex-row items-center justify-between gap-6">
                 <div class="flex items-center gap-2.5">
                     <div class="w-7 h-7 rounded-lg brand-gradient flex items-center justify-center text-white font-bold text-xs">E</div>
-                    <span class="font-bold">{{ config('brand.company_name', config('app.name', 'CyberDeals')) }}</span>
+                    <span class="font-bold">{{ config('brand.company_name', config('app.name', 'SalesVault')) }}</span>
                 </div>
                 <div class="flex items-center gap-6 text-sm text-gray-500 dark:text-gray-500">
                     <a href="#features" class="hover:text-gray-900 dark:hover:text-gray-300 transition-colors">Features</a>
@@ -317,7 +317,7 @@
             </div>
             <div class="mt-8 pt-6 border-t border-gray-200 dark:border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4">
                 <p class="text-xs text-gray-500 dark:text-gray-500">
-                    &copy; {{ date('Y') }} {{ config('brand.company_name', config('app.name', 'CyberDeals')) }}. All rights reserved.
+                    &copy; {{ date('Y') }} {{ config('brand.company_name', config('app.name', 'SalesVault')) }}. All rights reserved.
                 </p>
                 <p class="text-xs text-gray-500 dark:text-gray-500 flex items-center gap-1">
                     Powered by

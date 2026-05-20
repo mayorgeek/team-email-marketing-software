@@ -1,5 +1,5 @@
 @php
-    $brand = config('brand.company_name', 'CyberDeals');
+    $brand = config('brand.company_name', 'SalesVault');
 @endphp
 
 <x-app-layout>

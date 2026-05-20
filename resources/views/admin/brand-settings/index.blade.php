@@ -1,5 +1,5 @@
 @php
-    $brand = config('brand.company_name', 'CyberDeals');
+    $brand = config('brand.company_name', 'SalesVault');
 @endphp
 
 <x-app-layout>
@@ -16,7 +16,7 @@
 
                 <div>
                     <x-input-label for="company_name" :value="__('Company Name')" />
-                    <x-text-input id="company_name" name="company_name" type="text" class="mt-1 block w-full" :value="old('company_name', config('brand.company_name', 'CyberDeals'))" required />
+                    <x-text-input id="company_name" name="company_name" type="text" class="mt-1 block w-full" :value="old('company_name', config('brand.company_name', 'SalesVault'))" required />
                     <x-input-error :messages="$errors->get('company_name')" class="mt-2" />
                 </div>
 

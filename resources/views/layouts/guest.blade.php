@@ -7,7 +7,7 @@
 
     <script>if(localStorage.getItem('darkMode')==='true')document.documentElement.classList.add('dark')</script>
 
-    <title>{{ config('app.name', 'CyberDeals') }} — {{ $title ?? '' }}</title>
+    <title>{{ config('app.name', 'SalesVault') }} — {{ $title ?? '' }}</title>
 
     <link rel="preconnect" href="https://fonts.bunny.net">
     <link href="https://fonts.bunny.net/css?family=figtree:400,500,600,700,800&display=swap" rel="stylesheet" />
@@ -46,7 +46,7 @@
             <div class="flex items-center justify-between h-16">
                 <a href="/" class="flex items-center gap-2.5">
                     <div class="w-8 h-8 rounded-lg brand-gradient flex items-center justify-center text-white font-bold text-sm">E</div>
-                    <span class="font-bold text-lg">{{ config('brand.company_name', config('app.name', 'CyberDeals')) }}</span>
+                    <span class="font-bold text-lg">{{ config('brand.company_name', config('app.name', 'SalesVault')) }}</span>
                 </a>
                 <div class="flex items-center gap-3">
                     <a href="/" class="text-sm font-medium text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors">Home</a>
@@ -88,7 +88,7 @@
 
                 {{-- Footer --}}
                 <p class="mt-6 text-center text-xs text-gray-500 dark:text-gray-500">
-                    &copy; {{ date('Y') }} {{ config('brand.company_name', config('app.name', 'CyberDeals')) }}.
+                    &copy; {{ date('Y') }} {{ config('brand.company_name', config('app.name', 'SalesVault')) }}.
                     Powered by
                     <a href="https://aiotouchsoftwares.com" target="_blank" rel="noopener noreferrer" class="font-semibold brand-text hover:opacity-80 transition-opacity">
                         Aiotouch Softwares

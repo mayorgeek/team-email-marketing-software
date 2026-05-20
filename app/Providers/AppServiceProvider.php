@@ -18,10 +18,10 @@ class AppServiceProvider extends ServiceProvider
             $settings = BrandSetting::pluck('value', 'key')->toArray();
             config([
                 'brand' => $settings,
-                'app.name' => $settings['company_name'] ?? 'CyberDeals',
+                'app.name' => $settings['company_name'] ?? 'SalesVault',
             ]);
         } catch (\Exception $e) {
-            config(['brand' => ['company_name' => 'CyberDeals']]);
+            config(['brand' => ['company_name' => 'SalesVault']]);
         }
     }
 }

@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ $mail->subject }} — {{ config('brand.company_name', 'CyberDeals') }}</title>
+    <title>{{ $mail->subject }} — {{ config('brand.company_name', 'SalesVault') }}</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -165,7 +165,7 @@
 </head>
 <body>
     <div class="topbar">
-        <span class="topbar-brand">{{ config('brand.company_name', 'CyberDeals') }}</span>
+        <span class="topbar-brand">{{ config('brand.company_name', 'SalesVault') }}</span>
         <span class="topbar-badge">
             <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
             Email Preview
@@ -180,7 +180,7 @@
             </div>
             <div class="meta-field">
                 <span class="meta-label">{{ __('From:') }}</span>
-                <span class="meta-value">{{ config('brand.company_name', 'CyberDeals') }}</span>
+                <span class="meta-value">{{ config('brand.company_name', 'SalesVault') }}</span>
             </div>
         </div>
     </div>
@@ -200,7 +200,7 @@
     @endif
 
     <div class="footer">
-        <p>&copy; {{ date('Y') }} {{ config('brand.company_name', 'CyberDeals') }}. {{ __('All rights reserved.') }}</p>
+        <p>&copy; {{ date('Y') }} {{ config('brand.company_name', 'SalesVault') }}. {{ __('All rights reserved.') }}</p>
         <p style="margin-top: 4px;">{{ __('This is a preview of your email template.') }}</p>
     </div>
 </body>

@@ -10,7 +10,7 @@ class BrandSettingSeeder extends Seeder
     public function run(): void
     {
         $settings = [
-            ['key' => 'company_name', 'value' => 'CyberDeals'],
+            ['key' => 'company_name', 'value' => 'SalesVault'],
             ['key' => 'primary_color', 'value' => '#6366f1'],
             ['key' => 'secondary_color', 'value' => '#8b5cf6'],
             ['key' => 'accent_color', 'value' => '#06b6d4'],
